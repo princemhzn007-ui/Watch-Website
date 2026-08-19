@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Journal — Chronos</title><link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="header"><a class="logo" href="index.html">CHRONOS<span>.</span></a>
+<nav id="nav"><a href="index.html">Home</a><a href="products.html">Watches</a><a class="active" href="blog.html">Blog</a><a href="contact.html">Contact</a></nav>
+<button class="cart-btn" onclick="toggleCart()">Cart <span id="cartCount">0</span></button><button class="menu-btn" onclick="toggleMenu()">☰</button></header>
+<main>
+<section class="page-hero"><p class="eyebrow">THE CHRONOS JOURNAL</p><h1>Stories worth your time.</h1><p>Insights, styling ideas and watch culture by Prince Maharjan.</p></section>
+<section class="section blog-grid">
+<article class="blog-card"><div class="blog-image">01</div><p class="eyebrow">STYLE</p><h2>How to choose your everyday watch</h2><p>A practical guide to choosing a timepiece that works with your wardrobe, routine and personality.</p><small>By Prince Maharjan · 5 min read</small></article>
+<article class="blog-card"><div class="blog-image">02</div><p class="eyebrow">CRAFT</p><h2>Why mechanical watches still matter</h2><p>Mechanical movements turn precision into an art form. Here is what makes them special.</p><small>By Prince Maharjan · 4 min read</small></article>
+<article class="blog-card"><div class="blog-image">03</div><p class="eyebrow">GUIDE</p><h2>Building a watch collection</h2><p>Start small, buy intentionally and choose watches that give your collection a distinct character.</p><small>By Prince Maharjan · 6 min read</small></article>
+</section></main>
+<footer><div class="logo">CHRONOS<span>.</span></div><p>© 2024 Chronos. Designed by Prince Maharjan.</p></footer>
+<div id="cartPanel" class="cart-panel"><div class="cart-top"><h3>Your Cart</h3><button onclick="toggleCart()">×</button></div><div id="cartItems"></div><div class="cart-total">Total <strong id="cartTotal">₨0</strong></div></div><div id="overlay" class="overlay" onclick="toggleCart()"></div>
+<script src="js/script.js"></script>
+</body></html>
